@@ -1,0 +1,610 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Privacy Policy — FairTip</title>
+    <meta name="description" content="FairTip Privacy Policy. We collect no personal data. The app works fully offline." />
+    <link rel="canonical" href="https://lpgautofilling.online/privacypolicy.html" />
+
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=DM+Serif+Display:ital@0;1&family=DM+Sans:ital,opsz,wght@0,9..40,300;0,9..40,400;0,9..40,500;0,9..40,600;1,9..40,300&display=swap" rel="stylesheet" />
+
+    <style>
+        *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+
+        :root {
+            --green-900: #1A3D2B;
+            --green-800: #2D6A4F;
+            --green-700: #1B7A4A;
+            --green-600: #52B788;
+            --green-300: #B7E4C7;
+            --green-100: #D8F3DC;
+            --green-50:  #F4FAF6;
+            --cream:     #FAFAF7;
+            --ink:       #1A2E25;
+            --ink-muted: #5C7A6A;
+            --white:     #FFFFFF;
+            --radius:    16px;
+        }
+
+        body {
+            font-family: 'DM Sans', sans-serif;
+            background: var(--cream);
+            color: var(--ink);
+            line-height: 1.7;
+        }
+
+        /* ── Nav ── */
+        nav {
+            background: var(--green-800);
+            padding: 18px 40px;
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+        }
+
+        .nav-logo {
+            display: flex;
+            align-items: center;
+            gap: 10px;
+            text-decoration: none;
+        }
+
+        .nav-logo-mark {
+            width: 34px; height: 34px;
+            background: rgba(255,255,255,0.15);
+            border-radius: 9px;
+            display: flex; align-items: center; justify-content: center;
+        }
+
+        .nav-logo-text {
+            font-family: 'DM Serif Display', serif;
+            font-size: 1.15rem;
+            color: white;
+        }
+
+        .nav-back {
+            font-size: 0.85rem;
+            color: rgba(255,255,255,0.75);
+            text-decoration: none;
+            display: flex;
+            align-items: center;
+            gap: 6px;
+            transition: color 0.2s;
+        }
+
+        .nav-back:hover { color: white; }
+
+        /* ── Hero band ── */
+        .policy-hero {
+            background: linear-gradient(135deg, var(--green-800) 0%, var(--green-700) 100%);
+            padding: 64px 40px 80px;
+            text-align: center;
+            position: relative;
+            overflow: hidden;
+        }
+
+        .policy-hero::before {
+            content: '';
+            position: absolute;
+            inset: 0;
+            background: url("data:image/svg+xml,%3Csvg width='40' height='40' viewBox='0 0 40 40' xmlns='http://www.w3.org/2000/svg'%3E%3Cg fill='%23ffffff' fill-opacity='0.04'%3E%3Ccircle cx='20' cy='20' r='1'/%3E%3C/g%3E%3C/svg%3E");
+        }
+
+        .policy-hero-inner { position: relative; z-index: 1; }
+
+        .policy-badge {
+            display: inline-flex;
+            align-items: center;
+            gap: 8px;
+            background: rgba(255,255,255,0.12);
+            color: rgba(255,255,255,0.9);
+            padding: 6px 16px;
+            border-radius: 100px;
+            font-size: 0.78rem;
+            font-weight: 600;
+            letter-spacing: 0.06em;
+            text-transform: uppercase;
+            margin-bottom: 20px;
+        }
+
+        .policy-hero h1 {
+            font-family: 'DM Serif Display', serif;
+            font-size: clamp(2rem, 4vw, 3rem);
+            color: white;
+            margin-bottom: 14px;
+        }
+
+        .policy-hero p {
+            font-size: 1rem;
+            color: rgba(255,255,255,0.7);
+            max-width: 540px;
+            margin: 0 auto;
+            font-weight: 300;
+        }
+
+        .policy-meta {
+            margin-top: 24px;
+            font-size: 0.82rem;
+            color: rgba(255,255,255,0.5);
+        }
+
+        /* ── Summary chips ── */
+        .summary-bar {
+            background: var(--white);
+            border-bottom: 1px solid rgba(45,106,79,0.08);
+            padding: 28px 40px;
+        }
+
+        .summary-bar-inner {
+            max-width: 860px;
+            margin: 0 auto;
+            display: flex;
+            gap: 16px;
+            flex-wrap: wrap;
+            justify-content: center;
+        }
+
+        .chip {
+            display: flex;
+            align-items: center;
+            gap: 8px;
+            background: var(--green-50);
+            border: 1px solid var(--green-300);
+            border-radius: 100px;
+            padding: 8px 16px;
+            font-size: 0.82rem;
+            font-weight: 500;
+            color: var(--green-800);
+        }
+
+        .chip-icon { font-size: 1rem; }
+
+        /* ── Document body ── */
+        .policy-body {
+            max-width: 860px;
+            margin: 0 auto;
+            padding: 60px 40px 100px;
+        }
+
+        /* Table of contents */
+        .toc {
+            background: var(--white);
+            border: 1px solid rgba(45,106,79,0.1);
+            border-radius: var(--radius);
+            padding: 28px 32px;
+            margin-bottom: 56px;
+        }
+
+        .toc-title {
+            font-family: 'DM Serif Display', serif;
+            font-size: 1rem;
+            color: var(--ink);
+            margin-bottom: 16px;
+        }
+
+        .toc ol {
+            padding-left: 20px;
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 6px 32px;
+        }
+
+        .toc ol li {
+            font-size: 0.875rem;
+        }
+
+        .toc ol li a {
+            color: var(--green-800);
+            text-decoration: none;
+            font-weight: 500;
+            transition: color 0.2s;
+        }
+
+        .toc ol li a:hover {
+            color: var(--green-700);
+            text-decoration: underline;
+        }
+
+        /* Sections */
+        .policy-section {
+            margin-bottom: 52px;
+            scroll-margin-top: 80px;
+        }
+
+        .policy-section h2 {
+            font-family: 'DM Serif Display', serif;
+            font-size: 1.55rem;
+            color: var(--ink);
+            margin-bottom: 16px;
+            padding-bottom: 12px;
+            border-bottom: 1.5px solid var(--green-100);
+            display: flex;
+            align-items: center;
+            gap: 12px;
+        }
+
+        .section-number {
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            width: 28px; height: 28px;
+            background: var(--green-800);
+            color: white;
+            border-radius: 8px;
+            font-family: 'DM Sans', sans-serif;
+            font-size: 0.78rem;
+            font-weight: 700;
+            flex-shrink: 0;
+        }
+
+        .policy-section p {
+            font-size: 0.95rem;
+            color: #3A4E42;
+            margin-bottom: 14px;
+            font-weight: 300;
+        }
+
+        .policy-section p:last-child { margin-bottom: 0; }
+
+        .policy-section ul, .policy-section ol {
+            padding-left: 20px;
+            margin-bottom: 14px;
+        }
+
+        .policy-section li {
+            font-size: 0.95rem;
+            color: #3A4E42;
+            margin-bottom: 8px;
+            font-weight: 300;
+        }
+
+        .policy-section strong {
+            color: var(--ink);
+            font-weight: 600;
+        }
+
+        /* Highlight box */
+        .highlight-box {
+            background: var(--green-50);
+            border-left: 3px solid var(--green-800);
+            border-radius: 0 var(--radius) var(--radius) 0;
+            padding: 20px 24px;
+            margin: 20px 0;
+        }
+
+        .highlight-box p {
+            margin: 0;
+            font-size: 0.92rem;
+        }
+
+        /* No-collect list */
+        .no-collect-grid {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 12px;
+            margin: 16px 0;
+        }
+
+        .no-collect-item {
+            display: flex;
+            align-items: flex-start;
+            gap: 10px;
+            background: var(--white);
+            border: 1px solid rgba(45,106,79,0.1);
+            border-radius: 10px;
+            padding: 12px 14px;
+            font-size: 0.875rem;
+            color: #3A4E42;
+            font-weight: 300;
+        }
+
+        .no-collect-x {
+            width: 18px; height: 18px;
+            background: #FDECEA;
+            border-radius: 50%;
+            display: flex; align-items: center; justify-content: center;
+            font-size: 0.6rem;
+            color: #C62828;
+            flex-shrink: 0;
+            margin-top: 1px;
+            font-weight: 700;
+        }
+
+        /* Contact box */
+        .contact-box {
+            background: var(--green-800);
+            border-radius: var(--radius);
+            padding: 32px;
+            color: white;
+            text-align: center;
+            margin-top: 40px;
+        }
+
+        .contact-box h3 {
+            font-family: 'DM Serif Display', serif;
+            font-size: 1.3rem;
+            margin-bottom: 10px;
+        }
+
+        .contact-box p {
+            color: rgba(255,255,255,0.7) !important;
+            font-size: 0.9rem !important;
+            margin-bottom: 20px !important;
+        }
+
+        .contact-box a {
+            display: inline-flex;
+            align-items: center;
+            gap: 8px;
+            background: white;
+            color: var(--green-800);
+            text-decoration: none;
+            padding: 12px 28px;
+            border-radius: 100px;
+            font-weight: 600;
+            font-size: 0.9rem;
+            transition: all 0.2s;
+        }
+
+        .contact-box a:hover {
+            transform: translateY(-1px);
+            box-shadow: 0 6px 20px rgba(0,0,0,0.2);
+        }
+
+        /* ── Footer ── */
+        footer {
+            background: var(--green-900);
+            color: rgba(255,255,255,0.65);
+            padding: 40px;
+            text-align: center;
+        }
+
+        footer a {
+            color: var(--green-300);
+            text-decoration: none;
+        }
+
+        footer a:hover { text-decoration: underline; }
+
+        .footer-sep { margin: 0 12px; opacity: 0.3; }
+
+        @media (max-width: 640px) {
+            nav { padding: 14px 20px; }
+            .policy-hero { padding: 48px 20px 60px; }
+            .summary-bar { padding: 20px; }
+            .policy-body { padding: 40px 20px 80px; }
+            .toc ol { grid-template-columns: 1fr; }
+            .no-collect-grid { grid-template-columns: 1fr; }
+        }
+    </style>
+</head>
+<body>
+
+    <!-- ── Nav ── -->
+    <nav>
+        <a class="nav-logo" href="index.html">
+            <div class="nav-logo-mark">
+                <svg width="18" height="18" viewBox="0 0 24 24" fill="none">
+                    <path d="M12 2v2M12 20v2M12 7c-1.5 0-3 .8-3 2.5S10.5 12 12 12s3 .8 3 2.5S13.5 17 12 17M9 7h6M9 17h6" stroke="white" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+                </svg>
+            </div>
+            <span class="nav-logo-text">FairTip</span>
+        </a>
+        <a class="nav-back" href="index.html">
+            ← Back to Home
+        </a>
+    </nav>
+
+    <!-- ── Hero ── -->
+    <div class="policy-hero">
+        <div class="policy-hero-inner">
+            <div class="policy-badge">📄 Legal Document</div>
+            <h1>Privacy Policy</h1>
+            <p>We built FairTip with a simple promise: your data is yours. This policy explains exactly what we do — and don't — collect.</p>
+            <p class="policy-meta">
+                Effective date: January 1, 2025 &nbsp;·&nbsp;
+                Last updated: January 1, 2025 &nbsp;·&nbsp;
+                App version: 1.0
+            </p>
+        </div>
+    </div>
+
+    <!-- ── Summary chips ── -->
+    <div class="summary-bar">
+        <div class="summary-bar-inner">
+            <div class="chip"><span class="chip-icon">🔒</span> No personal data collected</div>
+            <div class="chip"><span class="chip-icon">📵</span> No internet permission</div>
+            <div class="chip"><span class="chip-icon">🚫</span> No ads or ad SDKs</div>
+            <div class="chip"><span class="chip-icon">🤝</span> No third-party sharing</div>
+            <div class="chip"><span class="chip-icon">💾</span> Data stays on your device</div>
+        </div>
+    </div>
+
+    <!-- ── Policy document ── -->
+    <div class="policy-body">
+
+        <!-- Table of Contents -->
+        <div class="toc">
+            <p class="toc-title">Table of Contents</p>
+            <ol>
+                <li><a href="#section-1">About This Policy</a></li>
+                <li><a href="#section-2">Information We Collect</a></li>
+                <li><a href="#section-3">How the App Works</a></li>
+                <li><a href="#section-4">Data Stored Locally</a></li>
+                <li><a href="#section-5">Third-Party Services</a></li>
+                <li><a href="#section-6">Permissions</a></li>
+                <li><a href="#section-7">Children's Privacy</a></li>
+                <li><a href="#section-8">Changes to This Policy</a></li>
+                <li><a href="#section-9">Contact Us</a></li>
+            </ol>
+        </div>
+
+        <!-- 1. About -->
+        <div class="policy-section" id="section-1">
+            <h2><span class="section-number">1</span> About This Policy</h2>
+            <p>
+                This Privacy Policy applies to the <strong>FairTip — Tip Calculator & Tracker</strong> Android application ("the App"), published by the developer reachable at <a href="mailto:lpgautofilling@gmail.com" style="color: var(--green-800); font-weight: 500;">lpgautofilling@gmail.com</a>, and the associated website at <strong>lpgautofilling.online</strong>.
+            </p>
+            <p>
+                By downloading and using FairTip, you agree to this policy. If you do not agree, please uninstall the App.
+            </p>
+            <div class="highlight-box">
+                <p>
+                    <strong>Short version:</strong> FairTip does not collect, transmit, or share any personal information. All data the App creates stays on your device and is never sent anywhere.
+                </p>
+            </div>
+        </div>
+
+        <!-- 2. Information We Collect -->
+        <div class="policy-section" id="section-2">
+            <h2><span class="section-number">2</span> Information We Collect</h2>
+            <p>
+                <strong>We collect absolutely nothing.</strong> FairTip does not gather, process, or store any information about you, your device, or your usage patterns on any server we own or operate.
+            </p>
+            <p>The following categories of data are <strong>never collected</strong>:</p>
+            <div class="no-collect-grid">
+                <div class="no-collect-item"><div class="no-collect-x">✕</div>Name, email, or any account information</div>
+                <div class="no-collect-item"><div class="no-collect-x">✕</div>Device identifiers or advertising IDs</div>
+                <div class="no-collect-item"><div class="no-collect-x">✕</div>Location data (GPS or IP-based)</div>
+                <div class="no-collect-item"><div class="no-collect-x">✕</div>Usage analytics or crash reports</div>
+                <div class="no-collect-item"><div class="no-collect-x">✕</div>Financial or payment information</div>
+                <div class="no-collect-item"><div class="no-collect-x">✕</div>Contact lists or calendar data</div>
+                <div class="no-collect-item"><div class="no-collect-x">✕</div>Camera or microphone data</div>
+                <div class="no-collect-item"><div class="no-collect-x">✕</div>Browsing history or app usage</div>
+            </div>
+        </div>
+
+        <!-- 3. How the App Works -->
+        <div class="policy-section" id="section-3">
+            <h2><span class="section-number">3</span> How the App Works</h2>
+            <p>
+                FairTip is a <strong>fully offline application</strong>. It performs all tip and bill-splitting calculations locally on your device using standard Android arithmetic. No calculation data, bill amount, or result is ever transmitted to any server.
+            </p>
+            <p>The core features and how they operate:</p>
+            <ul>
+                <li><strong>Tip Calculator:</strong> Computes tip amounts and totals in memory. Nothing is sent anywhere.</li>
+                <li><strong>Bill Splitter:</strong> Divides totals among people entirely on-device.</li>
+                <li><strong>Calculation History:</strong> Stored locally in a SQLite database file on your device only. We have no access to this database.</li>
+                <li><strong>Settings &amp; Preferences:</strong> Stored in Android SharedPreferences on your device only.</li>
+            </ul>
+            <p>
+                When you uninstall the App, all locally stored data is automatically deleted by the Android operating system.
+            </p>
+        </div>
+
+        <!-- 4. Local Data -->
+        <div class="policy-section" id="section-4">
+            <h2><span class="section-number">4</span> Data Stored Locally on Your Device</h2>
+            <p>
+                The App stores certain data <strong>on your device only</strong>, using standard Android storage mechanisms. This data is private to the App and inaccessible to us or any other app.
+            </p>
+            <ul>
+                <li><strong>Calculation history</strong> — Your saved tip calculations (bill amount, tip %, total, split count, date) stored in a local SQLite database (<code>fairtip.db</code>).</li>
+                <li><strong>User preferences</strong> — Your default tip percentage and default split count, stored in Android SharedPreferences (<code>fairtip_prefs</code>).</li>
+            </ul>
+            <div class="highlight-box">
+                <p>
+                    <strong>You are in full control.</strong> You can delete any or all history directly inside the App via History → Clear All, or Settings → Clear All History. Uninstalling the App permanently removes all stored data.
+                </p>
+            </div>
+        </div>
+
+        <!-- 5. Third-Party Services -->
+        <div class="policy-section" id="section-5">
+            <h2><span class="section-number">5</span> Third-Party Services</h2>
+            <p>
+                <strong>FairTip contains no third-party SDKs, analytics libraries, or advertisement networks.</strong>
+            </p>
+            <p>
+                We do not integrate any of the following in the App:
+            </p>
+            <ul>
+                <li>Analytics platforms (e.g. Firebase Analytics, Mixpanel, Amplitude)</li>
+                <li>Advertising networks (e.g. AdMob, Meta Audience Network)</li>
+                <li>Crash reporting tools (e.g. Crashlytics, Sentry)</li>
+                <li>Social media SDKs (e.g. Facebook SDK, Twitter SDK)</li>
+                <li>Any other third-party tracking or data collection library</li>
+            </ul>
+            <p>
+                The App is distributed through the <strong>Google Play Store</strong>. Google may collect certain information as part of their platform (such as download counts and device compatibility data) in accordance with <a href="https://policies.google.com/privacy" target="_blank" rel="noopener noreferrer" style="color: var(--green-800); font-weight: 500;">Google's Privacy Policy</a>. We have no control over and no access to data Google collects through their store platform.
+            </p>
+        </div>
+
+        <!-- 6. Permissions -->
+        <div class="policy-section" id="section-6">
+            <h2><span class="section-number">6</span> Android Permissions</h2>
+            <p>
+                FairTip requests <strong>zero runtime permissions</strong>. The App does not ask for access to your camera, microphone, location, contacts, storage, or any other sensitive device capability.
+            </p>
+            <p>
+                The App does not declare the <code>INTERNET</code> permission in its manifest and therefore <strong>cannot make any network requests</strong> — it is architecturally impossible for FairTip to send data over the internet.
+            </p>
+        </div>
+
+        <!-- 7. Children -->
+        <div class="policy-section" id="section-7">
+            <h2><span class="section-number">7</span> Children's Privacy</h2>
+            <p>
+                FairTip does not knowingly collect any information from anyone, including children under the age of 13. Because the App collects no data at all, it is safe for users of all ages.
+            </p>
+            <p>
+                The App complies with the Children's Online Privacy Protection Act (COPPA) and similar international regulations by design — there is simply nothing to collect.
+            </p>
+        </div>
+
+        <!-- 8. Changes -->
+        <div class="policy-section" id="section-8">
+            <h2><span class="section-number">8</span> Changes to This Privacy Policy</h2>
+            <p>
+                If we ever change this Privacy Policy, we will update the "Last updated" date at the top of this page and post the new policy here at <strong>lpgautofilling.online/privacypolicy.html</strong>.
+            </p>
+            <p>
+                We will also update the policy link inside the App. We encourage you to review this page periodically. Continued use of the App after any changes constitutes your acceptance of the updated policy.
+            </p>
+            <p>
+                In the unlikely event that future versions of the App introduce any form of data collection, we will prominently notify you and obtain your consent where required by law before doing so.
+            </p>
+        </div>
+
+        <!-- 9. Contact -->
+        <div class="policy-section" id="section-9">
+            <h2><span class="section-number">9</span> Contact Us</h2>
+            <p>
+                If you have any questions, concerns, or requests regarding this Privacy Policy or the App, please contact us at:
+            </p>
+            <ul>
+                <li><strong>Email:</strong> <a href="mailto:lpgautofilling@gmail.com" style="color: var(--green-800); font-weight: 500;">lpgautofilling@gmail.com</a></li>
+                <li><strong>Website:</strong> <a href="https://lpgautofilling.online" style="color: var(--green-800); font-weight: 500;">lpgautofilling.online</a></li>
+            </ul>
+            <p>We aim to respond to all inquiries within 5 business days.</p>
+
+            <div class="contact-box">
+                <h3>Have a question?</h3>
+                <p>We're happy to help with anything related to privacy, data, or the App.</p>
+                <a href="mailto:lpgautofilling@gmail.com">
+                    ✉️ lpgautofilling@gmail.com
+                </a>
+            </div>
+        </div>
+
+    </div>
+
+    <!-- ── Footer ── -->
+    <footer>
+        <p>
+            <a href="index.html">FairTip Home</a>
+            <span class="footer-sep">|</span>
+            <a href="mailto:lpgautofilling@gmail.com">lpgautofilling@gmail.com</a>
+            <span class="footer-sep">|</span>
+            <a href="https://lpgautofilling.online">lpgautofilling.online</a>
+        </p>
+        <p style="margin-top: 12px; font-size: 0.8rem; color: rgba(255,255,255,0.35);">
+            © 2025 FairTip. All rights reserved. · Privacy Policy effective January 1, 2025
+        </p>
+    </footer>
+
+</body>
+</html>
